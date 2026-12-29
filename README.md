@@ -35,5 +35,5 @@ volumeMounts:
 
 ### History
 This repo was previously included in a [mono repo](https://github.com/favish/docker-images) and the last published
-tag with that repo was `varnish-6_alpine_1.2.1`. The CircleCI build process now publishes to a new image
+tag with that repo was `varnish-6_alpine_1.2.1`. The GitHub Actions build now publishes to a new image
 on [Dockerhub](https://hub.docker.com/repository/docker/favish/varnish).
